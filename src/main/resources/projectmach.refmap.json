@@ -1,0 +1,106 @@
+{
+  "mappings": {
+    "dev/local/elytraflightfx/mixin/LocalPlayerSneakMixin": {
+      "isShiftKeyDown": "Lnet/minecraft/client/player/LocalPlayer;m_6144_()Z"
+    },
+    "dev/local/elytraflightfx/mixin/ServerFloatingGuardMixin": {
+      "tick": "Lnet/minecraft/server/network/ServerGamePacketListenerImpl;m_9933_()V"
+    },
+    "dev/local/elytraflightfx/mixin/LivingEntityTravelMixin": {
+      "travel": "Lnet/minecraft/world/entity/LivingEntity;m_7023_(Lnet/minecraft/world/phys/Vec3;)V"
+    },
+    "dev/local/elytraflightfx/mixin/LocalPlayerSendPositionMixin": {
+      "sendPosition": "Lnet/minecraft/client/player/LocalPlayer;m_108640_()V"
+    },
+    "dev/local/elytraflightfx/mixin/ClientPacketListenerChunkMixin": {
+      "handleLevelChunkWithLight": "Lnet/minecraft/client/multiplayer/ClientPacketListener;m_183388_(Lnet/minecraft/network/protocol/game/ClientboundLevelChunkWithLightPacket;)V"
+    },
+    "dev/local/elytraflightfx/mixin/EntityRenderDispatcherMixin": {
+      "m_114384_": "Lnet/minecraft/client/renderer/entity/EntityRenderDispatcher;m_114384_(Lnet/minecraft/world/entity/Entity;DDDFFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V"
+    },
+    "dev/local/elytraflightfx/mixin/MouseHandlerScrollMixin": {
+      "onScroll": "Lnet/minecraft/client/MouseHandler;m_91526_(JDD)V"
+    },
+    "dev/local/elytraflightfx/mixin/EntityTurnMixin": {
+      "m_19884_": "Lnet/minecraft/world/entity/Entity;m_19884_(DD)V"
+    },
+    "dev/local/elytraflightfx/mixin/GameRendererRollMixin": {
+      "m_109089_": "Lnet/minecraft/client/renderer/GameRenderer;m_109089_(FJLcom/mojang/blaze3d/vertex/PoseStack;)V"
+    },
+    "dev/local/elytraflightfx/mixin/PlayerRendererElytraPoseMixin": {
+      "m_7523_": "Lnet/minecraft/client/renderer/entity/player/PlayerRenderer;m_7523_(Lnet/minecraft/client/player/AbstractClientPlayer;Lcom/mojang/blaze3d/vertex/PoseStack;FFF)V"
+    },
+    "dev/local/elytraflightfx/mixin/PlayerModelPoseMixin": {
+      "m_6973_": "Lnet/minecraft/client/model/HumanoidModel;m_6973_(Lnet/minecraft/world/entity/Entity;FFFFF)V"
+    },
+    "dev/local/elytraflightfx/mixin/CameraMixin": {
+      "m_90575_": "Lnet/minecraft/client/Camera;m_90575_(Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/world/entity/Entity;ZZF)V"
+    },
+    "dev/local/elytraflightfx/mixin/ClientPacketListenerMotionMixin": {
+      "handleSetEntityMotion": "Lnet/minecraft/client/multiplayer/ClientPacketListener;m_8048_(Lnet/minecraft/network/protocol/game/ClientboundSetEntityMotionPacket;)V"
+    },
+    "dev/local/elytraflightfx/mixin/ClientPacketListenerEntitySyncMixin": {
+      "handleMoveEntity": "Lnet/minecraft/client/multiplayer/ClientPacketListener;m_7865_(Lnet/minecraft/network/protocol/game/ClientboundMoveEntityPacket;)V",
+      "handleTeleportEntity": "Lnet/minecraft/client/multiplayer/ClientPacketListener;m_6435_(Lnet/minecraft/network/protocol/game/ClientboundTeleportEntityPacket;)V"
+    },
+    "dev/local/elytraflightfx/mixin/EntityRenderDistanceMixin": {
+      "shouldRenderAtSqrDistance": "Lnet/minecraft/world/entity/Entity;m_6783_(D)Z"
+    },
+    "dev/local/elytraflightfx/mixin/EntitySharedFlagInvoker": {
+      "setSharedFlag": "Lnet/minecraft/world/entity/Entity;m_20115_(IZ)V"
+    },
+    "dev/local/elytraflightfx/mixin/RemotePlayerRenderDistanceMixin": {
+      "shouldRenderAtSqrDistance": "Lnet/minecraft/client/player/RemotePlayer;m_6783_(D)Z"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "dev/local/elytraflightfx/mixin/ServerFloatingGuardMixin": {
+        "tick": "Lnet/minecraft/server/network/ServerGamePacketListenerImpl;m_9933_()V"
+      },
+      "dev/local/elytraflightfx/mixin/LivingEntityTravelMixin": {
+        "travel": "Lnet/minecraft/world/entity/LivingEntity;m_7023_(Lnet/minecraft/world/phys/Vec3;)V"
+      },
+      "dev/local/elytraflightfx/mixin/LocalPlayerSendPositionMixin": {
+        "sendPosition": "Lnet/minecraft/client/player/LocalPlayer;m_108640_()V"
+      },
+      "dev/local/elytraflightfx/mixin/ClientPacketListenerChunkMixin": {
+        "handleLevelChunkWithLight": "Lnet/minecraft/client/multiplayer/ClientPacketListener;m_183388_(Lnet/minecraft/network/protocol/game/ClientboundLevelChunkWithLightPacket;)V"
+      },
+      "dev/local/elytraflightfx/mixin/EntityRenderDispatcherMixin": {
+        "m_114384_": "Lnet/minecraft/client/renderer/entity/EntityRenderDispatcher;m_114384_(Lnet/minecraft/world/entity/Entity;DDDFFLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;I)V"
+      },
+      "dev/local/elytraflightfx/mixin/EntityTurnMixin": {
+        "m_19884_": "Lnet/minecraft/world/entity/Entity;m_19884_(DD)V"
+      },
+      "dev/local/elytraflightfx/mixin/GameRendererRollMixin": {
+        "m_109089_": "Lnet/minecraft/client/renderer/GameRenderer;m_109089_(FJLcom/mojang/blaze3d/vertex/PoseStack;)V"
+      },
+      "dev/local/elytraflightfx/mixin/PlayerRendererElytraPoseMixin": {
+        "m_7523_": "Lnet/minecraft/client/renderer/entity/player/PlayerRenderer;m_7523_(Lnet/minecraft/client/player/AbstractClientPlayer;Lcom/mojang/blaze3d/vertex/PoseStack;FFF)V"
+      },
+      "dev/local/elytraflightfx/mixin/PlayerModelPoseMixin": {
+        "m_6973_": "Lnet/minecraft/client/model/HumanoidModel;m_6973_(Lnet/minecraft/world/entity/Entity;FFFFF)V"
+      },
+      "dev/local/elytraflightfx/mixin/CameraMixin": {
+        "m_90575_": "Lnet/minecraft/client/Camera;m_90575_(Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/world/entity/Entity;ZZF)V"
+      },
+      "dev/local/elytraflightfx/mixin/ClientPacketListenerMotionMixin": {
+        "handleSetEntityMotion": "Lnet/minecraft/client/multiplayer/ClientPacketListener;m_8048_(Lnet/minecraft/network/protocol/game/ClientboundSetEntityMotionPacket;)V"
+      },
+      "dev/local/elytraflightfx/mixin/ClientPacketListenerEntitySyncMixin": {
+        "handleMoveEntity": "Lnet/minecraft/client/multiplayer/ClientPacketListener;m_7865_(Lnet/minecraft/network/protocol/game/ClientboundMoveEntityPacket;)V",
+        "handleTeleportEntity": "Lnet/minecraft/client/multiplayer/ClientPacketListener;m_6435_(Lnet/minecraft/network/protocol/game/ClientboundTeleportEntityPacket;)V"
+      },
+      "dev/local/elytraflightfx/mixin/EntityRenderDistanceMixin": {
+        "shouldRenderAtSqrDistance": "Lnet/minecraft/world/entity/Entity;m_6783_(D)Z"
+      },
+      "dev/local/elytraflightfx/mixin/EntitySharedFlagInvoker": {
+        "setSharedFlag": "Lnet/minecraft/world/entity/Entity;m_20115_(IZ)V"
+      },
+      "dev/local/elytraflightfx/mixin/RemotePlayerRenderDistanceMixin": {
+        "shouldRenderAtSqrDistance": "Lnet/minecraft/client/player/RemotePlayer;m_6783_(D)Z"
+      }
+    }
+  }
+}

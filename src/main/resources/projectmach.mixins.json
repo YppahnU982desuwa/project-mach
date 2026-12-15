@@ -1,0 +1,47 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.local.elytraflightfx.mixin",
+  "refmap": "projectmach.refmap.json",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "ServerFloatingGuardMixin",
+    "CurioElytraStartMixin",
+    "CurioElytraKeepMixin"
+  ],
+  "client": [
+    "MouseHandlerScrollMixin",
+    "LivingEntityTravelMixin",
+    "LivingEntityWalkAnimMixin",
+    "ClientPacketListenerMotionMixin",
+    "ClientPacketListenerEntitySyncMixin",
+    "LocalPlayerSendPositionMixin",
+    "LocalPlayerSneakMixin",
+    "ClientPacketListenerChunkMixin",
+    "EntityRenderDispatcherMixin",
+    "EntityTurnMixin",
+    "FirstPersonHandHider",
+    "HandBobMixin",
+    "ProjectileAimMixin",
+    "GameRendererPickMixin",
+    "LocalPlayerCreativeFlightMixin",
+    "PlayerElytraStartBlockMixin",
+    "CameraMixin",
+    "CameraInvoker",
+    "PlayerRendererElytraPoseMixin",
+    "PlayerModelPoseMixin",
+    "CapeLayerMixin",
+    "HumanoidArmorLayerMixin",
+
+    "HumanoidModelAccessor",
+    "EntityRenderDistanceMixin",
+    "EntitySharedFlagInvoker",
+    "RemotePlayerRenderDistanceMixin",
+    "XaeroMinimapTrackedPoseMixin",
+    "XaeroWorldMapTrackedPoseMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
+

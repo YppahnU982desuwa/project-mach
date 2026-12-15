@@ -1,0 +1,32 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "MIT (code) / CC BY-NC-SA 4.0 (assets)"
+
+[[mods]]
+modId = "projectmach"
+version = "${mod_version}"
+displayName = "ProjecT MACH"
+logoFile="icon.png"
+authors = "YppahnU982"
+displayTest = "IGNORE_SERVER_VERSION"
+description = '''「任何足够先进的科技，都与魔法无异。」——亚瑟·克拉克'''
+
+[[mixins]]
+    config = "projectmach.mixins.json"
+
+[[mixins]]
+    config = "projectmach.ysm.mixins.json"
+
+[[dependencies.projectmach]]
+    modId = "forge"
+    mandatory = true
+    versionRange = "[47,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.projectmach]]
+    modId = "minecraft"
+    mandatory = true
+    versionRange = "[1.20.1,1.20.2)"
+    ordering = "NONE"
+    side = "BOTH"
